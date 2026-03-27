@@ -205,7 +205,7 @@ export default function App() {
         <div className="pixel-divider mb-[80px]" />
 
         {/* Boss Fights */}
-        <div className="mb-[120px]">
+        <div id="boss-fights" className="mb-[120px]">
           <BossFights />
         </div>
 

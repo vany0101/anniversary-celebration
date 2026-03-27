@@ -53,8 +53,8 @@ const achievements: Achievement[] = [
   },
   {
     id: 4,
-    title: "FAMILY INTRODUCTION COMPLETE",
-    description: "Successfully passed the final boss: meeting the parents. No casualties",
+    title: "FAMILY STORY COMPLETE",
+    description: "Successfully passed the final boss: know each other fam. No casualties",
     date: "Day 120",
     points: 800,
     rarity: "PLATINUM",

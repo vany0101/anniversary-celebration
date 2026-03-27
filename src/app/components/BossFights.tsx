@@ -34,7 +34,7 @@ const bosses: BossCard[] = [
     statusColor: "#10B981",
     sprite: <DragonBoss pixelSize={5} />,
     bossColor: "#EF4444",
-    weakness: "Musik Kenceng",
+    weakness: "Yang satu ngantukan, Yang satu nyetir",
     reward: "+200 Sabar EXP",
   },
   {
@@ -76,13 +76,13 @@ const bosses: BossCard[] = [
     statusColor: "#A855F7",
     sprite: <SkullBoss pixelSize={5} />,
     bossColor: "#F97316",
-    weakness: "I'm Sorry",
+    weakness: "Ya Maap, namanya juga hidup",
     reward: "+500 Bond EXP ★",
   },
   {
     id: 5,
     level: "STAGE 05",
-    bossName: "Hujan & Ga Dijemput",
+    bossName: "Hujan Deras",
     subtitle: "The Wet Rage Bat",
     difficulty: 3,
     xp: 1400,
@@ -90,7 +90,7 @@ const bosses: BossCard[] = [
     statusColor: "#10B981",
     sprite: <BatBoss pixelSize={5} />,
     bossColor: "#3B82F6",
-    weakness: "Payung & Sorry",
+    weakness: "Kalau ga terabas ya nanti aja",
     reward: "+100 Trust EXP",
   },
 ];

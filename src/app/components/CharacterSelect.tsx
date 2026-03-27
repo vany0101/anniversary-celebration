@@ -182,15 +182,12 @@ function PlayerCard({ playerNum, name, title, stats, sprite, accentColor }: Play
           ))}
         </div>
 
-        {/* Ready badge */}
-        <div
-          className="border-2 border-white text-center py-2"
-          style={{ backgroundColor: "#10B981" }}
-        >
-          <span className="pixel-font text-black" style={{ fontSize: 8 }}>
-            ▶ READY!
-          </span>
-        </div>
+       {/* Ready badge */}
+          <a href="#boss-fights" style={{ textDecoration: 'none', cursor: 'pointer', display: 'block', margin: '-2px' }}>
+      <div className="border-2 border-white text-center py-2" style={{ backgroundColor: 'rgb(16, 185, 129)' }}>
+       <span className="pixel-font text-black" style={{ fontSize: '8px' }}>▶ READY!</span>
+      </div>
+        </a>
       </div>
     </div>
   );
