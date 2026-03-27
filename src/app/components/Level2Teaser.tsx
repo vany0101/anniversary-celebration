@@ -86,10 +86,23 @@ function PixelPortal() {
 export function Level2Teaser() {
   const [blink, setBlink] = useState(true);
 
+  // --- LOGIKA REAKSI TOMBOL ---
+  const [continueText, setContinueText] = useState("▶ CONTINUE GAME");
+  const [isShaking, setIsShaking] = useState(false);
+
   useEffect(() => {
     const interval = setInterval(() => setBlink((b) => !b), 700);
     return () => clearInterval(interval);
   }, []);
+
+  const handleContinueClick = () => {
+    setContinueText("JOINED");
+  };
+
+  const handleQuitClick = () => {
+    setIsShaking(true);
+    setTimeout(() => setIsShaking(false), 300);
+  };
 
   return (
     <section className="w-full pb-16">
@@ -250,13 +263,15 @@ export function Level2Teaser() {
             </div>
           </div>
 
-          {/* Buttons */}
+          {/* Buttons Area */}
           <div className="flex flex-col sm:flex-row gap-4 items-center justify-center">
-            {/* Continue Game - primary */}
+            
+            {/* CONTINUE GAME */}
             <button
+              onClick={handleContinueClick}
               className="border-4 border-white px-8 py-5 cursor-pointer relative overflow-hidden group w-full sm:w-auto"
               style={{
-                backgroundColor: "#10B981",
+                backgroundColor: continueText === "JOINED" ? "#059669" : "#10B981",
                 boxShadow: "4px 4px 0 #065F46",
               }}
             >
@@ -265,23 +280,19 @@ export function Level2Teaser() {
                 className="pixel-font text-black relative z-10"
                 style={{ fontSize: "clamp(8px, 2vw, 12px)" }}
               >
-                ▶ CONTINUE GAME
+                {continueText}
               </span>
-              {/* Focus indicator dots */}
               <div className="absolute top-1 left-1 flex gap-0.5">
                 {[0, 1, 2].map((i) => (
-                  <div
-                    key={i}
-                    className="w-1.5 h-1.5"
-                    style={{ backgroundColor: "rgba(0,0,0,0.4)" }}
-                  />
+                  <div key={i} className="w-1.5 h-1.5" style={{ backgroundColor: "rgba(0,0,0,0.4)" }} />
                 ))}
               </div>
             </button>
 
-            {/* Quit Game - secondary */}
+            {/* QUIT GAME */}
             <button
-              className="border-4 border-white px-6 py-4 cursor-pointer relative overflow-hidden group w-full sm:w-auto"
+              onClick={handleQuitClick}
+              className={`border-4 border-white px-6 py-4 cursor-pointer relative overflow-hidden group w-full sm:w-auto transition-all ${isShaking ? 'animate-shake' : ''}`}
               style={{
                 backgroundColor: "#374151",
                 boxShadow: "4px 4px 0 #1F2937",

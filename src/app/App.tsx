@@ -54,6 +54,20 @@ const GLOBAL_STYLES = `
     50% { transform: translateY(-10px); }
   }
 
+  /* EFEK GETAR BARU */
+  @keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-4px); }
+    50% { transform: translateX(4px); }
+    75% { transform: translateX(-4px); }
+    100% { transform: translateX(0); }
+  }
+
+  .animate-shake {
+    animation: shake 0.2s ease-in-out infinite;
+    border-color: #EF4444 !important; /* Berubah merah saat getar */
+  }
+
   @keyframes characterBob {
     0%, 100% { transform: translateY(0); }
     50% { transform: translateY(-4px); }
